@@ -27,7 +27,7 @@
 - Busco uma oportunidade de **estágio ou posição inicial na área de tecnologia**, onde possa continuar aprendendo e contribuir com projetos reais.
 
 - São Paulo, SP
-- ## Tecnologias e Ferramentas
+## Tecnologias e Ferramentas
 
 ### Linguagens
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
@@ -92,6 +92,7 @@ Projeto interdisciplinar do 1º semestre da FECAP. Aplicação desktop para gere
 **Tecnologias:** C#, Windows Forms, .NET Framework, SQL e Git/GitHub
 
 🔗 [Ver projeto no GitHub](https://github.com/2026-1-NADS1-A/Projeto5)
+
 ## Estatísticas do GitHub
 
 <table>
@@ -113,8 +114,8 @@ Projeto interdisciplinar do 1º semestre da FECAP. Aplicação desktop para gere
 
 ## Certificações e estudos
 
-- **Cloud Computing Fundamentals** — IBM SkillsBuild
-- **Data Fundamentals** — IBM SkillsBuild
+- **[Cloud Computing Fundamentals](https://www.credly.com/badges/58db37c6-ad2d-4d89-8011-8185106a80cf/public_url)** — IBM SkillsBuild
+- **[Data Fundamentals](https://www.credly.com/badges/32789c4b-bf65-4cb4-a77f-52b9e5a8790e/public_url)** — IBM SkillsBuild
 - **Microsoft Azure Fundamentals (AZ-900)** — Curso preparatório
 - **Microsoft Azure Data Fundamentals (DP-900)** — Curso preparatório
 - **Excel na Prática** — Fundação Bradesco
