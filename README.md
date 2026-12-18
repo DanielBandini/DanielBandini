@@ -27,6 +27,7 @@
 - Busco uma oportunidade de **estágio ou posição inicial na área de tecnologia**, onde possa continuar aprendendo e contribuir com projetos reais.
 
 - São Paulo, SP
+
 ## Tecnologias e Ferramentas
 
 ### Linguagens
@@ -59,39 +60,39 @@
 
 ## Projetos em destaque
 
-###  FecapStudy
+### FecapStudy
 Plataforma de apoio ao estudo desenvolvida com foco em **Programação Orientada a Objetos**, integração com API e persistência de dados.
 
 **Tecnologias:** JavaScript, HTML, CSS, C#, MySQL e API REST
 
-🔗 [Ver projeto no GitHub](https://github.com/DanielBandini/POO-Minisistema)
+🔗 [Ver projeto no GitHub](https://github.com/DanielBandini/fecapstudy)
 
 ---
 
-###  TaskFlow
+### TaskFlow
 Sistema web responsivo para gerenciamento de tarefas, com criação, edição, filtros, prioridades, modo claro/escuro e armazenamento local.
 
 **Tecnologias:** HTML, CSS, JavaScript e localStorage
 
-🔗 [Ver projeto no GitHub](https://github.com/DanielBandini/taskflow-gerenciador)
+🔗 [Ver projeto no GitHub](https://github.com/DanielBandini/taskflow)
 
 ---
 
-###  KFKA — Plataforma de Gestão Educacional
+### KFKA — Plataforma de Gestão Educacional
 Projeto interdisciplinar desenvolvido em equipe na FECAP. Plataforma Full Stack para gestão e acompanhamento de alunos, com diferentes perfis de acesso.
 
 **Tecnologias:** React, Node.js, Express, MySQL, JWT, Git/GitHub e Railway
 
-🔗 [Ver projeto no GitHub](https://github.com/2026-2-NADS2/Projeto12)
+🔗 [Ver projeto no GitHub](https://github.com/DanielBandini/kfka-gestao-educacional)
 
 ---
 
-###  Messier Data & Creative
+### Messier Data & Creative
 Projeto interdisciplinar do 1º semestre da FECAP. Aplicação desktop para gerenciamento de assinaturas de jogos educacionais.
 
-**Tecnologias:** C#, Windows Forms, .NET Framework, SQL e Git/GitHub
+**Tecnologias:** C#, Windows Forms, .NET 8, Git/GitHub
 
-🔗 [Ver projeto no GitHub](https://github.com/2026-1-NADS1-A/Projeto5)
+🔗 [Ver projeto no GitHub](https://github.com/DanielBandini/messier-data-creative)
 
 ## Estatísticas do GitHub
 
